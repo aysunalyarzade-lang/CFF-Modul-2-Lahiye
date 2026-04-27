@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+
+}
+
+.myBox {
+    width: 23vw;
+    /* margin-top: 100px; */
+    border: 1px solid #C4C4C4;
+    border-top: 25px solid #e5a52f;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 200px auto
+
+}
+
+h1 {
+    font-family: Roboto, sans-serif;  
+    text-align: center;
+    font-weight: bolder;
+}
+
+.whitebottom {
+    margin: 13px 0px;
+    margin-left: auto;
+    display: block;
+    cursor: pointer;
+    transition: filter 0.2s;
+
+}
+.input-area {
+    border: 1px solid #c4c4c4;
+    border-radius: 10px;
+   
+    display: flex;
+    padding: 10px 5px;
+
+}
+
+.list-container {
+    counter-reset: item;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+    margin: 10px 0px;
+    list-style: none;
+    padding-left: 25px;
+
+
+}
+
+.list-container li {
+   display: flex;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+.list-container li .box {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.list-container li::before {
+    content: counter(item) ".";
+    counter-increment: item;
+    font-weight: bold;
+    margin-right: 8px;
+    color: black;
+}
+
+input {
+    border: none;
+    width: 80%;
+    outline: none;
+}
+
+
+.text {
+    width: 60%;
+    margin: 20px auto;
+    background-color: #833ae0;
+    border-radius: 70px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+}
+
+.plus {
+    height: 42px;
+    width: 42px;
+   
+    border: none;
+    border-radius: 52%;
+    font-size: 20px;
+    background-color: #aa68fe;
+    color: white;
+    cursor: pointer;
+   
+
+}
+
+.add {
+    flex: 1;
+    color: white;
+    border: none;
+    height: 45px;
+    background-color: #833ae0;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.list-container li:hover {
+    background-color: #f0e6ff; 
+}
+
+.delete-item {
+    color: white;
+    border: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+    transition: 0.2s;
+}
+
+.whitedelete-item:hover {
+    background-color: #833ae0;
+    transform: scale(1.1);
+}
+
+.whitedelete-icon:hover {
+    content: url("./imagesss/Bdelete.svg");
+}
+.whitebottom:hover{
+    filter: brightness(0.5);
+}
+
+.whitedelete {
+    cursor: pointer;
+}
+.whitedelete:hover{
+    filter: brightness(0.3);
+    transform: scale(1.1);
+    
+}
+/* .blackpen-icon:hover {
+    content: url("./imagesss/blackpen-purple.svg");
+}
+
+.blackpen-icon {
+    position: absolute;
+    right: 30px;
+    top: 50%;
+
+    cursor: pointer;
+    transform: translateY(-50%);
+} */
